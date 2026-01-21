@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل حساب جديد</title>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+</head>
+<body>
+<div class="login-container">
+  <h2>تسجيل حساب جديد</h2>
+  <form id="registerForm">
+    <input type="text" id="name" placeholder="الاسم" required>
+    <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+    <input type="password" id="password" placeholder="كلمة المرور" required>
+    <select id="role">
+      <option value="student">طالب</option>
+      <option value="teacher">مدرس</option>
+    </select>
+    <button type="submit">تسجيل</button>
+  </form>
+  <p>لديك حساب؟ <a href="index.html">سجل دخول</a></p>
+</div>
+<script src="assets/js/pages/register_page.js"></script>
+</body>
+</html>
